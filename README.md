@@ -1,6 +1,6 @@
 # Aaron Carrasco
 
-**Hands-on CTO & AI Platform Architect** at APX Stream · San Antonio, TX (Remote / Hybrid)
+**Hands-on CTO & AI Platform Architect** · San Antonio, TX (Remote / Hybrid)
 
 Building **evidence-gated AI agent systems**, distributed fintech infrastructure, and modern TypeScript & .NET platforms serving **130+ institutional asset managers** across **7,600+ production commits**.
 
